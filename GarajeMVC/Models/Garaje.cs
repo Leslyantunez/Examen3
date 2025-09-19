@@ -1,5 +1,6 @@
 ﻿using System.Security.Cryptography.X509Certificates;
 
+
 namespace GarajeMVC.Models
 {
     public class Garaje
@@ -23,9 +24,10 @@ namespace GarajeMVC.Models
             this.autos = new List<Auto>();
             
         }
-        public string getdescripcion()
+        
+        public string getDescripcion()
         {
-            return this.getdescripcion();
+            return this.descripcion;
         }
       
         public void ingresarAuto(Auto auto)
